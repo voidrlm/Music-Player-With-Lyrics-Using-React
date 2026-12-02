@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1038"/>
+      <stop offset="0.55" stop-color="#6b2a7a"/>
+      <stop offset="1" stop-color="#f0727a"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd27a"/>
+      <stop offset="1" stop-color="#ff5f8f"/>
+    </linearGradient>
+    <clipPath id="sunClip"><circle cx="300" cy="330" r="130"/></clipPath>
+  </defs>
+  <rect width="600" height="600" fill="url(#sky)"/>
+  <g fill="#fff" opacity="0.7">
+    <circle cx="80" cy="70" r="1.6"/><circle cx="160" cy="130" r="1.2"/><circle cx="250" cy="50" r="1.4"/>
+    <circle cx="420" cy="90" r="1.8"/><circle cx="520" cy="60" r="1.2"/><circle cx="470" cy="170" r="1.1"/>
+    <circle cx="60" cy="200" r="1.1"/><circle cx="350" cy="140" r="1"/>
+  </g>
+  <g clip-path="url(#sunClip)">
+    <rect x="160" y="190" width="280" height="280" fill="url(#sun)"/>
+    <g fill="#6b2a7a">
+      <rect x="160" y="350" width="280" height="6"/><rect x="160" y="372" width="280" height="9"/>
+      <rect x="160" y="396" width="280" height="12"/><rect x="160" y="424" width="280" height="16"/>
+    </g>
+  </g>
+  <polygon points="0,470 120,380 220,440 320,360 440,450 600,390 600,600 0,600" fill="#2a1446"/>
+  <rect y="470" width="600" height="130" fill="#140a26"/>
+  <g stroke="#ff7ab6" stroke-width="2" opacity="0.65">
+    <line x1="300" y1="470" x2="300" y2="600"/><line x1="300" y1="470" x2="120" y2="600"/>
+    <line x1="300" y1="470" x2="480" y2="600"/><line x1="300" y1="470" x2="-60" y2="600"/>
+    <line x1="300" y1="470" x2="660" y2="600"/>
+    <line x1="0" y1="490" x2="600" y2="490"/><line x1="0" y1="518" x2="600" y2="518"/>
+    <line x1="0" y1="556" x2="600" y2="556"/>
+  </g>
+</svg>
